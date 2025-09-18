@@ -1,3 +1,101 @@
+
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "ad_image_1",
+      "description": "A vibrant city street at night",
+      "imageUrl": "https://picsum.photos/seed/ad1/600/600",
+      "imageHint": "city night"
+    },
+    {
+      "id": "ad_image_2",
+      "description": "A serene mountain landscape at sunrise",
+      "imageUrl": "https://picsum.photos/seed/ad2/600/600",
+      "imageHint": "mountain sunrise"
+    },
+    {
+      "id": "ad_image_3",
+      "description": "Close-up of a delicious plate of pasta",
+      "imageUrl": "https://picsum.photos/seed/ad3/600/600",
+      "imageHint": "food pasta"
+    },
+    {
+      "id": "ad_image_4",
+      "description": "A person working on a laptop in a modern cafe",
+      "imageUrl": "https://picsum.photos/seed/ad4/600/600",
+      "imageHint": "remote work"
+    },
+    {
+      "id": "ad_image_5",
+      "description": "A group of friends laughing together outdoors",
+      "imageUrl": "https://picsum.photos/seed/ad5/600/600",
+      "imageHint": "friends laughing"
+    },
+    {
+      "id": "ad_image_6",
+      "description": "A sleek, modern electric car on a coastal road",
+      "imageUrl": "https://picsum.photos/seed/ad6/600/600",
+      "imageHint": "electric car"
+    },
+    {
+      "id": "ad_image_7",
+      "description": "A person practicing yoga on a beach",
+      "imageUrl": "https://picsum.photos/seed/ad7/600/600",
+      "imageHint": "beach yoga"
+    },
+    {
+      "id": "ad_image_8",
+      "description": "Abstract architectural details of a building",
+      "imageUrl": "https://picsum.photos/seed/ad8/600/600",
+      "imageHint": "abstract architecture"
+    },
+    {
+      "id": "ad_image_9",
+      "description": "A cute dog playing with a ball in a park",
+      "imageUrl": "https://picsum.photos/seed/ad9/600/600",
+      "imageHint": "dog park"
+    },
+    {
+      "id": "ad_image_10",
+      "description": "A collection of vintage cameras on a shelf",
+      "imageUrl": "https://picsum.photos/seed/ad10/600/600",
+      "imageHint": "vintage cameras"
+    },
+    {
+      "id": "swap_image_1",
+      "description": "A tropical beach with palm trees",
+      "imageUrl": "https://picsum.photos/seed/swap1/600/600",
+      "imageHint": "tropical beach"
+    },
+    {
+      "id": "swap_image_2",
+      "description": "A dense forest with sunbeams shining through",
+      "imageUrl": "https://picsum.photos/seed/swap2/600/600",
+      "imageHint": "forest sunbeams"
+    },
+    {
+      "id": "swap_image_3",
+      "description": "A minimalist office interior",
+      "imageUrl": "https://picsum.photos/seed/swap3/600/600",
+      "imageHint": "minimalist office"
+    },
+    {
+      "id": "swap_image_4",
+      "description": "A colorful fruit market stall",
+      "imageUrl": "https://picsum.photos/seed/swap4/600/600",
+      "imageHint": "fruit market"
+    },
+    {
+      "id": "swap_image_5",
+      "description": "A person hiking on a mountain trail",
+      "imageUrl": "https://picsum.photos/seed/swap5/600/600",
+      "imageHint": "mountain hiking"
+    },
+    {
+      "id": "swap_image_6",
+      "description": "An aerial view of a coastline",
+      "imageUrl": "https://picsum.photos/seed/swap6/600/600",
+      "imageHint": "aerial coastline"
+    }
+  ]
 }
